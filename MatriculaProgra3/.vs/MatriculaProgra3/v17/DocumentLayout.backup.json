@@ -3,8 +3,12 @@
   "WorkspaceRootPath": "D:\\Jonathan\\UAM\\2025\\Cuatrimestre III\\Pragramaci\u00F3n III\\PrograIII\\MatriculaProgra3\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{EDEEB03C-0A0E-4994-BD4F-0BD63C7968B3}|Entidades\\Entidades.csproj|d:\\jonathan\\uam\\2025\\cuatrimestre iii\\pragramaci\u00F3n iii\\prograiii\\matriculaprogra3\\entidades\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EDEEB03C-0A0E-4994-BD4F-0BD63C7968B3}|Entidades\\Entidades.csproj|solutionrelative:entidades\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{DDCF0982-E5A6-480E-BED7-088AAC6441CF}|LogicaLN\\LogicaLN.csproj|d:\\jonathan\\uam\\2025\\cuatrimestre iii\\pragramaci\u00F3n iii\\prograiii\\matriculaprogra3\\logicaln\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DDCF0982-E5A6-480E-BED7-088AAC6441CF}|LogicaLN\\LogicaLN.csproj|solutionrelative:logicaln\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EDEEB03C-0A0E-4994-BD4F-0BD63C7968B3}|Entidades\\Entidades.csproj|D:\\Jonathan\\UAM\\2025\\Cuatrimestre III\\Pragramaci\u00F3n III\\PrograIII\\MatriculaProgra3\\entidades\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EDEEB03C-0A0E-4994-BD4F-0BD63C7968B3}|Entidades\\Entidades.csproj|solutionrelative:entidades\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -220,18 +224,26 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Class1.cs",
-              "DocumentMoniker": "D:\\Jonathan\\UAM\\2025\\Cuatrimestre III\\Pragramaci\u00F3n III\\PrograIII\\MatriculaProgra3\\Entidades\\Class1.cs",
-              "RelativeDocumentMoniker": "Entidades\\Class1.cs",
-              "ToolTip": "D:\\Jonathan\\UAM\\2025\\Cuatrimestre III\\Pragramaci\u00F3n III\\PrograIII\\MatriculaProgra3\\Entidades\\Class1.cs",
-              "RelativeToolTip": "Entidades\\Class1.cs",
+              "DocumentMoniker": "D:\\Jonathan\\UAM\\2025\\Cuatrimestre III\\Pragramaci\u00F3n III\\PrograIII\\MatriculaProgra3\\LogicaLN\\Class1.cs",
+              "RelativeDocumentMoniker": "LogicaLN\\Class1.cs",
+              "ToolTip": "D:\\Jonathan\\UAM\\2025\\Cuatrimestre III\\Pragramaci\u00F3n III\\PrograIII\\MatriculaProgra3\\LogicaLN\\Class1.cs",
+              "RelativeToolTip": "LogicaLN\\Class1.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-12T20:30:39.797Z",
+              "WhenOpened": "2025-11-12T20:38:37.055Z",
               "EditorCaption": ""
             },
             {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "D:\\Jonathan\\UAM\\2025\\Cuatrimestre III\\Pragramaci\u00F3n III\\PrograIII\\MatriculaProgra3\\Entidades\\Usuario.cs",
+              "RelativeDocumentMoniker": "Entidades\\Usuario.cs",
+              "ToolTip": "D:\\Jonathan\\UAM\\2025\\Cuatrimestre III\\Pragramaci\u00F3n III\\PrograIII\\MatriculaProgra3\\Entidades\\Usuario.cs",
+              "RelativeToolTip": "Entidades\\Usuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T20:30:39.797Z"
             }
           ]
         }
