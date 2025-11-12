@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "Nuevo perfil",
+    "Projects": [
+      {
+        "Path": "Servicio\\Servicio.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "Presentacion\\Presentacion.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
